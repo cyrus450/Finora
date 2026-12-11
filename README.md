@@ -15,6 +15,7 @@ If you already have the project locally, open a terminal in its existing folder.
 
 ```sh
 npm run setup
+npm run db
 npm run seed
 npm run dev
 ```
