@@ -2,9 +2,16 @@
 
 A local-first personal finance tracker for INR. Record income and expenses, set monthly budgets, allocate savings to goals and explore an interactive financial statement. The development demo contains six months of synthetic activity.
 
-## Open the demo
+## Quick start
 
-From this project folder, run the following on first use.
+Install Git and Node.js 22.12 or later with npm. Clone the repository on your computer.
+
+```sh
+git clone https://github.com/cyrus450/Finora.git
+cd Finora
+```
+
+If you already have the project locally, open a terminal in its existing folder. On first use, install the dependencies, generate the demo and start both web servers.
 
 ```sh
 npm run setup
