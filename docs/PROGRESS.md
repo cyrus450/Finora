@@ -1,0 +1,5 @@
+- [x] Inspect environment and repository instructions (empty Git repository).
+- [x] Verify registration, expense entry, persistence and dashboard total.
+- [x] Complete financial workflows and isolation tests.
+- [x] Verify analytics, seed and acceptance fixture.
+- [x] Review responsive UI, build and finish handoff.

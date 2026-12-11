@@ -1,0 +1,27 @@
+{
+  "name": "finora-client",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.9.1",
+    "axios": "^1.12.0",
+    "recharts": "^3.2.0",
+    "motion": "^12.23.0",
+    "lucide-react": "^0.562.0",
+    "sonner": "^2.0.7",
+    "@fontsource-variable/manrope": "^5.2.0",
+    "@fontsource-variable/inter": "^5.2.0"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "tailwindcss": "^4.1.0",
+    "@tailwindcss/vite": "^4.1.0"
+  }
+}
